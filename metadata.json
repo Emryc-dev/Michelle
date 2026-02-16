@@ -1,0 +1,7 @@
+{
+  "name": "Romantic Birthday Tribute",
+  "description": "A beautiful, premium romantic birthday website featuring smooth animations, a photo gallery, heartfelt messaging, and magical effects.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
